@@ -1,0 +1,6 @@
+##fileformat=VCFv4.2
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele frequency">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	1000	.	A	G	.	PASS	AF=0.10
+chr1	2000	.	C	T	.	PASS	AF=0.20
+chr1	3000	.	G	A,C	.	PASS	AF=0.02,0.12

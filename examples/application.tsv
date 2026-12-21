@@ -1,0 +1,2 @@
+sample_id	pair	child_vcf	mother_vcf
+DEMO01	DEMO	offspring.vcf	mother.vcf

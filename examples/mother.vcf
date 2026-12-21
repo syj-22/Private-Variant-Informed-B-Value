@@ -1,0 +1,11 @@
+##fileformat=VCFv4.2
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Depth">
+##INFO=<ID=set,Number=1,Type=String,Description="Variant category">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	DEMO_MOTHER
+chr1	1000	.	A	G	600	PASS	DP=100;set=snv	GT:AD	1/1:0,100
+chr1	2000	.	C	T	600	PASS	DP=100;set=snv	GT:AD	1/1:0,100
+chr1	3000	.	G	A	600	PASS	DP=100;set=snv	GT:AD	0/1:50,50
+chr1	4000	.	T	C	600	PASS	DP=100;set=snv	GT:AD	1/1:0,100
+chr1	5000	.	A	C	600	PASS	DP=100;set=snv	GT:AD	1/1:0,100
